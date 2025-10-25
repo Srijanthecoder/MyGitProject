@@ -1,1 +1,2 @@
-Hello this is my first Git file
+Hello Git
+This line was added from my local system
